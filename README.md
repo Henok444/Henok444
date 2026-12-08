@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=4000&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&lines=Henok;AI+%2F+ML+Engineer+%26+Researcher;NLP+%26+Document+AI+for+Ethiopian+languages;Production+ML+with+honest+evaluation" alt="Henok: AI / ML Engineer & Researcher"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=4000&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&lines=Henok;AI+%2F+ML+Engineer+%26+Researcher;NLP+%26+Document+AI+for+Ethiopian+languages;Production+ML" alt="Henok: AI / ML Engineer & Researcher"/>
 
 <br/>
 
