@@ -65,7 +65,7 @@ henok = {
 
 | Project | What it does | Result |
 |:--|:--|:--|
-| [**Work-overdue risk prediction**](https://github.com/Henok444/pms-overdue-work-risk-prediction) | 14-table PostgreSQL project-management DB → one-row-per-task SQL dataset → point-in-time features → classifier → threshold & error analysis | **ROC-AUC 0.96**, and 0.99 on a time-based holdout |
+| [**Overdue-task risk prediction**](https://github.com/Henok444/overdue-task-risk-prediction) | 14-table PostgreSQL project-management DB → one-row-per-task dataset → leakage-safe point-in-time features → XGBoost → threshold & error analysis | **ROC-AUC 0.96** on a random split. A strict time split is harder, documented in the limitations. |
 | [**Dynamic task distribution**](https://github.com/Henok444/dynamic-task-distribution-ml) | Completion / acceptance / review models for a crowd-work platform, turned into a batch-allocation policy (team project, I built the data and modelling layers) | Completion model **AUC 0.98** (GroupKFold). In an offline simulation the policy gave **5.1× more completions per 1,000 tasks allocated**. |
 | **Customer segmentation for retail banking** (team project, technical lead) | 7 unsupervised method families on 884k customers, with a stability suite (bootstrap, multi-seed, ARI/NMI, matched Jaccard) and a selection scorecard | Reproducible pipeline: 32 tests, hashed run manifest |
 | **Amharic speech assistant: retrieval** (team project) | Hybrid FAISS + BM25 search with reciprocal-rank fusion and an Ethiopic-aware sentence splitter, behind FastAPI | Retrieval layer |
