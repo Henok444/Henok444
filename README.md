@@ -57,7 +57,7 @@ henok = {
 
 | Project | Question | Result |
 |:--|:--|:--|
-| [**Ethiopic tokenization**](https://github.com/Henok444/ethiopic-tokenization) | Does splitting Ge'ez syllables into consonant + vowel streams before BPE help Amharic language models? | **~30% fewer tokens per word** and **17–21% lower bits-per-character**, robust under step-, character- and FLOP-matched budgets |
+| [**Ethiopic tokenization**](https://github.com/Henok444/ethiopic-tokenization) | Does splitting Ge'ez syllables into consonant + vowel streams before BPE help Amharic tokenization? | Root-aware merges raise root-token consistency. My own follow-up found the compact variant drops vowel information, and the lossless version costs more tokens than BPE, so this is an open question, documented honestly. |
 | **OCR for Ethiopian documents** ([code](https://github.com/Henok444/ethiopian-document-verification-system)) | Which open OCR / vision-language models can read printed and handwritten Amharic and Afaan Oromo? | Benchmarked ~15 models. Printed Amharic: best setup **16.6% CER** at 0.16 s/line. Handwritten Afaan Oromo: **13.6% CER**. Handwritten Amharic is still open. |
 | **RL for Amharic tokenization** (residency research) | Can a shaped reward teach an RL agent better word splits? | Designed and tested the environment and reward (88 tests). Showed the reward favours BPE-like splits on 17 of 24 hard words, so the reward needed redesign. |
 
